@@ -11,13 +11,19 @@ const Navbar: React.FC = () => {
     <nav className="fixed top-0 w-full bg-white z-30 shadow-md">
       <div className="container mx-auto flex items-center justify-between px-4 py-3">
         {/* Logo / Title */}
-        <div
-          className="text-customGold text-2xl font-bold cursor-pointer"
-          style={{ fontFamily: "Thai" }}
-          onClick={() => window.location.reload()} // Reloads the page on click
-        >
-          HoLy Bake
-        </div>
+        <Link href="/" className="flex items-center space-x-2 cursor-pointer">
+          <img
+            src="/images/logo.jpg"
+            alt="Holy Bake Logo - EST. 2017 Faith Hope Love"
+            className="h-12 w-12 md:h-14 md:w-14 rounded-full object-cover"
+          />
+          <span
+            className="text-customGold text-2xl font-bold"
+            style={{ fontFamily: "Thai" }}
+          >
+            HoLy Bake
+          </span>
+        </Link>
 
         {/* Desktop Links */}
         <div className="hidden md:flex space-x-6 items-center">
