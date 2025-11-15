@@ -11,8 +11,8 @@ const HistoryPage = () => {
           <div className="space-y-4">
             <h2 className="text-xl font-semibold text-yellow-700">ปี ค.ศ 2014</h2>
             <p className="text-yellow-600">จุดเริ่มต้นของ &quot;ครองแครงไฮโซ&quot;</p>
-            <div className="w-full h-40 bg-yellow-100 rounded-lg flex items-center justify-center shadow-inner">
-              <p className="text-yellow-500">Image Placeholder</p>
+            <div className="w-full h-64 rounded-lg overflow-hidden shadow-lg">
+              <img src="/images/3.jpg" alt="Caramel popcorn production - early products" className="w-full h-full object-cover" />
             </div>
           </div>
 
@@ -35,11 +35,11 @@ const HistoryPage = () => {
               เช่น Green corner shop ร้านอาหาร ขนม เครื่องดื่มเพื่อคนรักสุขภาพ/คลีน, Cafe Amezon เป็นต้น
             </p>
             <p className="text-yellow-600">
-              ผลิตภัณฑ์ได้รับความสนใจจากลูกค้าและสื่อมวลชน ได้รับเชิญให้สัมภาษณ์ในรายการ 
+              ผลิตภัณฑ์ได้รับความสนใจจากลูกค้าและสื่อมวลชน ได้รับเชิญให้สัมภาษณ์ในรายการ
               &quot;ประตูสู่เศรษฐี&quot; ทางช่อง PPTV HD36 และอีกหลายรายการ
             </p>
-            <div className="w-full h-40 bg-yellow-100 rounded-lg flex items-center justify-center shadow-inner">
-              <p className="text-yellow-500">Image Placeholder</p>
+            <div className="w-full h-64 rounded-lg overflow-hidden shadow-lg">
+              <img src="/images/1.jpg" alt="Holy Bake production facility with caramel popcorn" className="w-full h-full object-cover" />
             </div>
           </div>
 
@@ -52,11 +52,11 @@ const HistoryPage = () => {
               ณ IMPACT Arena, Exhibition and Convention Center, Muang Thong Thani
             </p>
             <p className="text-yellow-600">
-              ได้รับเชิญให้สัมภาษณ์ลงนิตยสารชั้นนำทั้งในและต่างประเทศ เช่น นิตยสาร TAMAGO, 
+              ได้รับเชิญให้สัมภาษณ์ลงนิตยสารชั้นนำทั้งในและต่างประเทศ เช่น นิตยสาร TAMAGO,
               นิตยสาร @Kitchen และนิตยสาร Gourmet &amp; Cuisine
             </p>
-            <div className="w-full h-40 bg-yellow-100 rounded-lg flex items-center justify-center shadow-inner">
-              <p className="text-yellow-500">Image Placeholder</p>
+            <div className="w-full h-64 rounded-lg overflow-hidden shadow-lg">
+              <img src="/images/13.jpg" alt="Holy Bake booth at shopping mall anniversary event" className="w-full h-full object-cover" />
             </div>
           </div>
 
@@ -64,12 +64,12 @@ const HistoryPage = () => {
           <div className="space-y-4">
             <h2 className="text-xl font-semibold text-yellow-700">ปี ค.ศ 2020</h2>
             <p className="text-yellow-600">
-              ได้รับคัดเลือกจากกรมส่งเสริมอุตสาหกรรม กระทรวงอุตสาหกรรม 
-              เข้าร่วมโครงการฝึกอบรมหลักสูตร &quot;เสริมสร้างผู้ประกอบการใหม่ (New Entrepreneur Creation : NEC)&quot; 
+              ได้รับคัดเลือกจากกรมส่งเสริมอุตสาหกรรม กระทรวงอุตสาหกรรม
+              เข้าร่วมโครงการฝึกอบรมหลักสูตร &quot;เสริมสร้างผู้ประกอบการใหม่ (New Entrepreneur Creation : NEC)&quot;
               เพื่อพัฒนาผู้ประกอบการใหม่ ให้สามารถก่อตั้งกิจการได้สำเร็จและดำเนินธุรกิจได้อย่างต่อเนื่อง
             </p>
-            <div className="w-full h-40 bg-yellow-100 rounded-lg flex items-center justify-center shadow-inner">
-              <p className="text-yellow-500">Image Placeholder</p>
+            <div className="w-full h-64 rounded-lg overflow-hidden shadow-lg">
+              <img src="/images/11.jpg" alt="Holy Bake product market stall with various desserts" className="w-full h-full object-cover" />
             </div>
           </div>
 
@@ -81,11 +81,11 @@ const HistoryPage = () => {
               เข้าร่วมโครงการฝึกอบรมหลักสูตร &quot;ยกระดับศักยภาพผู้ประกอบการในการเข้าถึงแหล่งทุน&quot;
             </p>
             <p className="text-yellow-600">
-              เริ่มเปิดรับตัวแทนจำหน่าย จนมีตัวแทนกว่า 30 สาขาทั่วกรุงเทพและต่างจังหวัด 
+              เริ่มเปิดรับตัวแทนจำหน่าย จนมีตัวแทนกว่า 30 สาขาทั่วกรุงเทพและต่างจังหวัด
               ด้วยการันตียอดขายกว่า 30,000 ชิ้น
             </p>
-            <div className="w-full h-40 bg-yellow-100 rounded-lg flex items-center justify-center shadow-inner">
-              <p className="text-yellow-500">Image Placeholder</p>
+            <div className="w-full h-64 rounded-lg overflow-hidden shadow-lg">
+              <img src="/images/7.jpg" alt="Holy Bake product display case with variety of desserts" className="w-full h-full object-cover" />
             </div>
           </div>
 
@@ -93,11 +93,11 @@ const HistoryPage = () => {
           <div className="space-y-4">
             <h2 className="text-xl font-semibold text-yellow-700">ปี ค.ศ 2024</h2>
             <p className="text-yellow-600">
-              ได้จดทะเบียนอาหารกับสำนักงานคณะกรรมการอาหารและยา (FDA) 
+              ได้จดทะเบียนอาหารกับสำนักงานคณะกรรมการอาหารและยา (FDA)
               เป็นสัญลักษณ์ยืนยันถึงคุณภาพและความปลอดภัยของผลิตภัณฑ์
             </p>
-            <div className="w-full h-40 bg-yellow-100 rounded-lg flex items-center justify-center shadow-inner">
-              <p className="text-yellow-500">Image Placeholder</p>
+            <div className="w-full h-64 rounded-lg overflow-hidden shadow-lg">
+              <img src="/images/4.jpg" alt="Holy Bake professional product display with tarts and desserts" className="w-full h-full object-cover" />
             </div>
           </div>
         </section>
